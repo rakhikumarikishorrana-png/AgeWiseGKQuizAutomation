@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="16" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-17T15:41:33 IST" name="AgeWise GK Quiz Test Suite" finished-at="2026-12-17T15:42:16 IST" duration-ms="43099">
+    <groups>
+    </groups>
+    <test started-at="2026-12-17T15:41:33 IST" name="GK Quiz Automation Tests" finished-at="2026-12-17T15:42:16 IST" duration-ms="43099">
+      <class name="com.gkquiz.tests.RegistrationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:40 IST" name="setUp" finished-at="2026-12-17T15:41:41 IST" duration-ms="1732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAgeField()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:41 IST" name="verifyAgeField" finished-at="2026-12-17T15:41:42 IST" duration-ms="45" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAgeField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:42 IST" name="tearDown" finished-at="2026-12-17T15:41:42 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:42 IST" name="setUp" finished-at="2026-12-17T15:41:44 IST" duration-ms="2479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNameField()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:44 IST" name="verifyNameField" finished-at="2026-12-17T15:41:44 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNameField -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:44 IST" name="tearDown" finished-at="2026-12-17T15:41:45 IST" duration-ms="298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:45 IST" name="setUp" finished-at="2026-12-17T15:41:47 IST" duration-ms="2306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyUserCanEnterNameAndAge()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:47 IST" name="verifyUserCanEnterNameAndAge" finished-at="2026-12-17T15:41:47 IST" duration-ms="219" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserCanEnterNameAndAge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.RegistrationTest@647fd8ce]" started-at="2026-12-17T15:41:47 IST" name="tearDown" finished-at="2026-12-17T15:41:47 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.RegistrationTest -->
+      <class name="com.gkquiz.tests.HomePageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:33 IST" name="setUp" finished-at="2026-12-17T15:41:36 IST" duration-ms="2520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyHomePageTitle()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:36 IST" name="verifyHomePageTitle" finished-at="2026-12-17T15:41:36 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePageTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:36 IST" name="tearDown" finished-at="2026-12-17T15:41:36 IST" duration-ms="428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:36 IST" name="setUp" finished-at="2026-12-17T15:41:38 IST" duration-ms="1566" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyNameAndAgeFields()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:38 IST" name="verifyNameAndAgeFields" finished-at="2026-12-17T15:41:38 IST" duration-ms="72" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNameAndAgeFields -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:38 IST" name="tearDown" finished-at="2026-12-17T15:41:38 IST" duration-ms="203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:38 IST" name="setUp" finished-at="2026-12-17T15:41:39 IST" duration-ms="1605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyRegistrationFormDisplayed()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:39 IST" name="verifyRegistrationFormDisplayed" finished-at="2026-12-17T15:41:40 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationFormDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.HomePageTest@16e7dcfd]" started-at="2026-12-17T15:41:40 IST" name="tearDown" finished-at="2026-12-17T15:41:40 IST" duration-ms="240" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.HomePageTest -->
+      <class name="com.gkquiz.tests.QuizValidationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:07 IST" name="setUp" finished-at="2026-12-17T15:42:09 IST" duration-ms="1802" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAgeAboveHundred()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:09 IST" name="verifyAgeAboveHundred" finished-at="2026-12-17T15:42:09 IST" duration-ms="317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAgeAboveHundred -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:09 IST" name="tearDown" finished-at="2026-12-17T15:42:10 IST" duration-ms="261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:10 IST" name="setUp" finished-at="2026-12-17T15:42:11 IST" duration-ms="1659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAgeBelowFive()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:11 IST" name="verifyAgeBelowFive" finished-at="2026-12-17T15:42:11 IST" duration-ms="252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAgeBelowFive -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:11 IST" name="tearDown" finished-at="2026-12-17T15:42:12 IST" duration-ms="258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:12 IST" name="setUp" finished-at="2026-12-17T15:42:13 IST" duration-ms="1659" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEmptyAge()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:13 IST" name="verifyEmptyAge" finished-at="2026-12-17T15:42:14 IST" duration-ms="257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptyAge -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:14 IST" name="tearDown" finished-at="2026-12-17T15:42:14 IST" duration-ms="334" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:14 IST" name="setUp" finished-at="2026-12-17T15:42:16 IST" duration-ms="1669" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEmptyName()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:16 IST" name="verifyEmptyName" finished-at="2026-12-17T15:42:16 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEmptyName -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizValidationTest@1ffe63b9]" started-at="2026-12-17T15:42:16 IST" name="tearDown" finished-at="2026-12-17T15:42:16 IST" duration-ms="226" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.QuizValidationTest -->
+      <class name="com.gkquiz.tests.QuizTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:53 IST" name="setUp" finished-at="2026-12-17T15:41:55 IST" duration-ms="1977" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAnswerOptionsDisplayed()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:55 IST" name="verifyAnswerOptionsDisplayed" finished-at="2026-12-17T15:41:55 IST" duration-ms="429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAnswerOptionsDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:55 IST" name="tearDown" finished-at="2026-12-17T15:41:55 IST" duration-ms="379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:55 IST" name="setUp" finished-at="2026-12-17T15:41:57 IST" duration-ms="2002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyQuizQuestionDisplayed()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:57 IST" name="verifyQuizQuestionDisplayed" finished-at="2026-12-17T15:41:58 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyQuizQuestionDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.QuizTest@78aab498]" started-at="2026-12-17T15:41:58 IST" name="tearDown" finished-at="2026-12-17T15:41:58 IST" duration-ms="299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.QuizTest -->
+      <class name="com.gkquiz.tests.AgeGroupTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:47 IST" name="setUp" finished-at="2026-12-17T15:41:49 IST" duration-ms="1964" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyBeginnerAgeGroup()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:49 IST" name="verifyBeginnerAgeGroup" finished-at="2026-12-17T15:41:50 IST" duration-ms="338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBeginnerAgeGroup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:50 IST" name="tearDown" finished-at="2026-12-17T15:41:50 IST" duration-ms="390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:50 IST" name="setUp" finished-at="2026-12-17T15:41:52 IST" duration-ms="1907" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyEasyAgeGroup()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:52 IST" name="verifyEasyAgeGroup" finished-at="2026-12-17T15:41:52 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyEasyAgeGroup -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.AgeGroupTest@159f197]" started-at="2026-12-17T15:41:52 IST" name="tearDown" finished-at="2026-12-17T15:41:53 IST" duration-ms="278" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.AgeGroupTest -->
+      <class name="com.gkquiz.tests.ScoreTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:41:58 IST" name="setUp" finished-at="2026-12-17T15:42:00 IST" duration-ms="1803" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyFinalScoreDisplayed()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:42:00 IST" name="verifyFinalScoreDisplayed" finished-at="2026-12-17T15:42:02 IST" duration-ms="2021" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyFinalScoreDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:42:02 IST" name="tearDown" finished-at="2026-12-17T15:42:02 IST" duration-ms="302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:42:02 IST" name="setUp" finished-at="2026-12-17T15:42:04 IST" duration-ms="2048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyPercentageDisplayed()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:42:04 IST" name="verifyPercentageDisplayed" finished-at="2026-12-17T15:42:07 IST" duration-ms="2515" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPercentageDisplayed -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.gkquiz.tests.ScoreTest@5dd6264]" started-at="2026-12-17T15:42:07 IST" name="tearDown" finished-at="2026-12-17T15:42:07 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.gkquiz.tests.ScoreTest -->
+    </test> <!-- GK Quiz Automation Tests -->
+  </suite> <!-- AgeWise GK Quiz Test Suite -->
+</testng-results>

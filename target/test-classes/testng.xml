@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="AgeWise GK Quiz Test Suite">
+
+    <test name="GK Quiz Automation Tests">
+
+        <classes>
+            <class name="com.gkquiz.tests.HomePageTest"/>
+            <class name="com.gkquiz.tests.RegistrationTest"/>
+            <class name="com.gkquiz.tests.AgeGroupTest"/>
+            <class name="com.gkquiz.tests.QuizTest"/>
+            <class name="com.gkquiz.tests.ScoreTest"/>
+            <class name="com.gkquiz.tests.QuizValidationTest"/>
+        </classes>
+        
+
+    </test>
+
+</suite>
