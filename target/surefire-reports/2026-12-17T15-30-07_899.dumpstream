@@ -1,5 +1,0 @@
-# Created at 2026-12-17T15:30:08.206
-Boot Manifest-JAR contains absolute paths in classpath 'D:\OJT_Project\AgeWiseGKQuizAutomation\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-
