@@ -40,4 +40,24 @@ public class AgeGroupTest extends BaseTest {
 
         System.out.println("Beginner age group verified.");
     }
+
+    @Test
+    public void verifyIncorrectAgeGroup() {
+
+        driver.findElement(By.id("username")).sendKeys("Rahul");
+        driver.findElement(By.id("age")).sendKeys("7");
+
+        driver.findElement(By.id("registration"))
+              .findElement(By.tagName("button")).click();
+
+        // Intentional failure for TestNG demonstration
+        Assert.assertTrue(
+            driver.findElement(By.id("ageGroup"))
+                  .getText().contains("Beginner"),
+            "Intentional failure: Age 7 should belong to Easy group."
+        );
+
+        System.out.println("Age group validation completed.");
+    }
+
 }
